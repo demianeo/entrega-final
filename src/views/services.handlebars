@@ -1,0 +1,16 @@
+<h1>Servicios</h1>
+
+<section id="services-list">
+    {{#each services}}
+        <article class="service-card" data-service-id="{{_id}}">
+            <h2>{{name}}</h2>
+            <p>{{description}}</p>
+            <p>Duración: {{duration}} minutos</p>
+            <p>Precio: ${{price}}</p>
+            <p>Categoría: {{category}}</p>
+            <p>Disponibilidad: {{#if available}}Disponible{{else}}No disponible{{/if}}</p>
+        </article>
+    {{else}}
+        <p id="empty-message">No hay servicios disponibles.</p>
+    {{/each}}
+</section>

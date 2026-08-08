@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    color: #1f2937;
+}
+
+#services-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.service-card {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.service-card h2 {
+    margin-top: 0;
+}

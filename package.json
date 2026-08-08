@@ -1,0 +1,22 @@
+{
+  "name": "service-manager",
+  "version": "1.0.0",
+  "description": "Administrador de servicios para un sistema de turnos y reservas",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Demian",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.4",
+    "mongoose": "^9.9.1",
+    "socket.io": "^4.8.3",
+    "zod": "^4.4.3"
+  }
+}
